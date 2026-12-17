@@ -1,0 +1,4 @@
+cesta_git: C:/Cesta/K/Tvemu/Webu
+autor: Jan Novák
+nazev_webu: Můj Blog o Technologiích
+ga_kod: G-XXXXXXXXXX
